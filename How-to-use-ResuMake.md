@@ -1,9 +1,3 @@
-Welcome to the ResuMake wiki!
-
-
-***
-
-
 ## How to run ResuMake locally
 
 1. Download the ResuMake source code
